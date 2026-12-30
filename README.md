@@ -14,7 +14,7 @@ Sistema de gestión y trazabilidad de donaciones con microservicios, desarrollad
 App para decidir qué cocinar con lo que hay en casa y armar la lista de compras. Investigación, arquitectura de la información, wireframes, accesibilidad WCAG y prueba con usuaria.
 [Ver caso de estudio](recetapp/README.md) · [Prototipo en Figma](https://www.figma.com/proto/NSporlewVguK5WmliDWFVl/RecetApp-%C2%B7-Wireframes-%E2%80%94-Anal%C3%ADa?node-id=0-1)
 
-![RecetApp](recetapp/img/flujo-principal.png)
+![RecetApp](recetapp/recetapp/img/flujo-principal.png)
 
 ### 🥛 [Control Planta Láctea](https://github.com/Cynthia-21/porfolio/tree/main/control-planta-lactea)
 Simulador interactivo del proceso de industrialización de la leche, con panel de control docente y participación en vivo del curso.
