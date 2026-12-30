@@ -6,7 +6,7 @@ Me interesa el desarrollo de software aplicado a problemas concretos — desde m
 
 ## Proyectos
 
-###📦 [DonaTrack Back](https://github.com/Cynthia-21/TP-ANUAL-DISENIO-BACKEND-2026)[DonaTrack Front](https://github.com/Cynthia-21/TP-ANUAL-DISENIO-FRONTEND-2026)
+###📦 [DonaTrack Back](https://github.com/Cynthia-21/TP-ANUAL-DISENIO-BACKEND-2026)[ DonaTrack Front](https://github.com/Cynthia-21/TP-ANUAL-DISENIO-FRONTEND-2026)
 Sistema de gestión y trazabilidad de donaciones con microservicios, desarrollado en equipo. Trabajé en el servicio de notificaciones (email, SMS, WhatsApp y Discord) y en el front.
 `Java` `Spring Boot` `RabbitMQ` `PostgreSQL` `Docker`
 
